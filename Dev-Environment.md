@@ -1,11 +1,15 @@
-## Hello! 
+## Introduction! 
 
-This page hopes to successfully explain how you can set up a dev environment for our mod. 
+This page hopes to successfully explain how you can set up a dev environment for our mod.
 
-it's not that complicated as all you will need is a bit of common sense and a .pbo packer.
+it's not that complicated as all you will need is a bit of common sense and a .pbo packer (We personally use addon builder with a python script to pack multiple folders).
+
+/-- This step is optional, if you have a .pbo packer already --\
+Download Arma 3 Tools from steam. Once downloaded, navigate to the directory, open the addon builder folder (and associated program inside). Complete setup if it asks you to. Once done, you should see a program like [this](https://user-images.githubusercontent.com/78276788/208785832-962bad3a-0e43-4412-88b0-f579ad9bb502.png):
+
 
 ## Steps
 
-1. Create a new folder in your area of choice. Name it whatever you want but preferably something you will understand for the future (We use USCG_Mod_Revamped, the name of our GitHub repo).
+1. Create a new folder in your area of choice. We'll call this new_folder. Name it whatever you want but preferably something you will understand for the future (We use USCG_Mod_Revamped, the name of our GitHub repo). Inside new_folder create another folder called @[new_folder]
 
-2. This step depends on what you're doing. If you plan on adding support for another helicopter, move here
+3. This step depends on what you're doing. If you plan on adding support for another helicopter, move here
