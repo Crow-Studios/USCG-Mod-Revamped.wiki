@@ -17,6 +17,8 @@ That should cover most if not all commonly used files. Without it, nothing would
 
 ## Steps
 
-1. Create a new folder in your area of choice. We'll call this new_folder. Name it whatever you want but preferably something you will understand for the future (We use USCG_Mod_Revamped, the name of our GitHub repo). Inside new_folder create another folder called @[new_folder]
+1. Create a new folder in your area of choice. We'll call this new_folder. Name it whatever you want but preferably something you will understand for the future. Inside new_folder create another folder called @[new_folder]. Now you want to create an "addons" and "keys" folder. In this example we'll be using USCG_Mod_Example. It should look like this:
 
-3. This step depends on what you're doing. If you plan on adding support for another helicopter, move here
+![image](https://user-images.githubusercontent.com/78276788/208788233-108534db-5a60-4f61-b52b-91da14d8c896.png)
+
+2. This step depends on what you're doing. If you plan on adding support for another helicopter, move here
